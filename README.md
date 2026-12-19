@@ -119,7 +119,12 @@ OpenAI SharpLogRamsey.
 
 ## AI assistance
 
-This manuscript was produced using models in the GPT-6 series. The author is currently working to understand the proof in detail and aims to prepare a formal research paper in the near future.
+This manuscript was produced using models in the GPT-6 series.
+The author is currently working to understand the proof in detail
+and aims to prepare a formal research paper. Since our proof relies
+on a black-box result from OpenAI, the author also plans to rewrite
+the proof of that result in a human-readable form. As a result,
+the preparation of the formal paper may take some time.
 
 ## Related work
 
