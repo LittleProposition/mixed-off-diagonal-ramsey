@@ -98,8 +98,6 @@ The principal cited declaration is
 Related entropy-cost bounds are cited from
 [ExcessCost.lean](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/lean/OAI/Combinatorics/SharpRamsey/Marking/ExcessCost.lean).
 
-The external compression argument is **quoted, not independently reproved**.
-
 ## Keywords and related searches
 
 Off-diagonal Ramsey numbers; multicolour Ramsey numbers; multicolor Ramsey
@@ -121,4 +119,19 @@ OpenAI SharpLogRamsey.
 
 ## AI assistance
 
-This manuscript was produced by GPT-6 under the author's guidance.
+This manuscript was produced using models in the GPT-6 series. The author is currently working to understand the proof in detail and aims to prepare a formal research paper in the near future.
+
+## Related work
+
+Shortly after the initial release of this manuscript,
+[SYnThesis-416](https://github.com/SYnThesis-416/Off-Diagonal-Ramsey-Bounds)
+independently obtained a similar result and further improved our
+lower bound by replacing the additional factor $(\log t)^\varepsilon$
+in the denominator with $(\log\log t)^S$.
+
+Moreover, when $s_i\in\{3,4\}$ for every $i\in[k]$,
+SYnThesis-416 determined the Ramsey numbers up to a constant factor,
+providing an elegant unification and extension of the recent results of
+[Andrades, Campos and Morris](https://arxiv.org/abs/2609.28455),
+[Shangguan](https://arxiv.org/abs/2612.25127),
+and [Chen](https://arxiv.org/abs/2612.25670).
