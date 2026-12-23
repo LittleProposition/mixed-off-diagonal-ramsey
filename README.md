@@ -1,5 +1,7 @@
 # Common Independent Sets in Graphs with Different Forbidden Cliques
 
+[Article summary and original problem](https://littleproposition.github.io/01-manuscripts-in-preparation/mixed-off-diagonal-ramsey/) · [Direct PDF](https://littleproposition.github.io/01-manuscripts-in-preparation/mixed-off-diagonal-ramsey/common_independent_sets_mixed_cliques.pdf) · [Project notes](https://github.com/LittleProposition/01-manuscripts-in-preparation/blob/main/mixed-off-diagonal-ramsey/README.md)
+
 **Manuscript:** *Common independent sets in $K_{s_1}$-free, $\ldots$, $K_{s_k}$-free graphs.*
 
 [Read the PDF](./common_independent_sets_mixed_cliques.pdf) · [Read the LaTeX manuscript](./common_independent_sets_mixed_cliques.tex)
