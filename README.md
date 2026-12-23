@@ -102,22 +102,7 @@ Related entropy-cost bounds are cited from
 
 ## Keywords and related searches
 
-Off-diagonal Ramsey numbers; multicolour Ramsey numbers; multicolor Ramsey
-numbers; generalized Ramsey numbers; mixed Ramsey numbers;
-$r(s_1,\ldots,s_k,t)$; $r(s_1,s_2,t)$;
-$r(3,4,t)$; $r(4,4,t)$; $r(3,4,5,t)$;
-Ramsey numbers with fixed small cliques;
-$K_s$-free graphs; $K_4$-free graphs;
-common independent sets in graphs with different forbidden cliques;
-independence number of the union of $K_s$-free graphs;
-ordered flag graphs; Bradač digraph; projective geometry;
-probabilistic combinatorics; extremal graph theory;
-Shannon entropy; entropy method; entropy compression;
-single-colour compression; orthogonal rectangles; rectangle occupancy;
-rectangle peeling; projection-closed covering families;
-He--Wigderson upper bound; Andrades--Campos--Morris;
-OpenAI SharpLogRamsey.
-
+Mixed off-diagonal Ramsey numbers; multicolour Ramsey numbers; multicolor Ramsey numbers; generalized Ramsey numbers; multicolour off-diagonal Ramsey theory; Ramsey numbers with different forbidden cliques; asymmetric Ramsey numbers; common independent sets in graphs with different forbidden cliques; common independent sets in K_s-free graphs; union of clique-free graphs; independence number of the union of K_s-free graphs; fixed small cliques; triangle-free graphs; K4-free graphs; K_r-free graphs; r(s1,...,sk,t); r(s1,s2,t); r(3,t); r(4,t); r(3,3,t); r(3,4,t); r(4,4,t); r(3,4,5,t); mixed three-colour Ramsey numbers; logarithmic exponent; sharp logarithmic Ramsey bounds; t^(S+1)/(log t)^(S+o(1)); He–Wigderson (He and Wigderson); *Multicolor Ramsey numbers via pseudorandom graphs* (arXiv:1910.06287); Bradač (Bradac), *Off-diagonal Ramsey numbers* (arXiv:2605.28793); ordered flag digraphs D*(s-1,q); projective flag graphs; pseudorandom graphs; projective geometry; Andrades–Campos–Morris; independent set counting; OpenAI SharpLogRamsey; selected-step theorem; orthogonal rectangles; rectangle occupancy; rectangle peeling; entropy compression; Shannon entropy; projection-closed covering families; SYnThesis-416 Off-Diagonal-Ramsey-Bounds; probabilistic combinatorics; extremal graph theory.
 
 ## AI assistance
 
